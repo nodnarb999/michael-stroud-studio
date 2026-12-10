@@ -1,0 +1,57 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm install
+      - name: Retrieve artwork assets
+        run: |
+          mkdir -p public/art
+          curl -fL "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1400&q=88&fit=crop" -o public/art/chromatic-rhythm.jpg
+          curl -fL "https://images.unsplash.com/photo-1549490349-8643362247b5?w=1400&q=88&fit=crop" -o public/art/velvet-horizon.jpg
+          curl -fL "https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=1400&q=88&fit=crop" -o public/art/soft-geometry.jpg
+          curl -fL "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=1400&q=88&fit=crop" -o public/art/golden-hour.jpg
+          curl -fL "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1400&q=88&fit=crop" -o public/art/blue-reverie.jpg
+          curl -fL "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=1400&q=88&fit=crop" -o public/art/quiet-forms.jpg
+      - name: Build site
+        run: npm run build
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
