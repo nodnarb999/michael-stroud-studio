@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore expressive, museum-quality art prints by independent artist Michael Stroud. Original art, thoughtfully made for your space." />
+  <meta name="theme-color" content="#f4f1ea" />
+  <title>Michael Stroud — Art to feel something.</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement">
+    <span>Independent art. Extraordinary spaces.</span>
+    <span class="announcement-center">Complimentary shipping on orders over $150</span>
+    <a href="#print-guide">The print guide <span aria-hidden="true">↗</span></a>
+  </div>
+  <header class="site-header" id="site-header">
+    <a class="wordmark" href="#top" aria-label="Michael Stroud home"><span>MICHAEL</span><span>STROUD</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#collection">The collection</a><a href="#story">My story</a><a href="#print-guide">Print guide</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button search-trigger" aria-label="Search the collection"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg><span>Search</span></button>
+      <button class="cart-trigger" aria-label="Open shopping bag, 0 items"><span>Bag</span><span class="cart-count">0</span></button>
+      <button class="menu-trigger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#collection"><span>01</span>The collection</a><a href="#story"><span>02</span>My story</a><a href="#print-guide"><span>03</span>Print guide</a>
+    <button class="mobile-search">Search the collection <span>↗</span></button>
+    <p>Original art, thoughtfully reproduced.<br />From my studio to your space.</p>
+  </nav>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span></span> ART TO FEEL SOMETHING</p>
+        <h1>Art that moves.<br /><em>Spaces that feel.</em></h1>
+        <p class="hero-intro">Expressive, limited-edition prints for people who want their space to feel a little more like them.</p>
+        <div class="hero-ctas"><a class="button button-dark" href="#collection">Explore the collection <span class="button-arrow" aria-hidden="true">↗</span></a><a class="underlined-link" href="#story">Meet the artist <span aria-hidden="true">→</span></a></div>
+        <div class="hero-footnote"><span class="mini-star" aria-hidden="true">✳</span><p>Made with feeling.<br />Printed with intention.</p></div>
+      </div>
+      <div class="hero-visual" aria-label="Featured artwork: Chromatic Rhythm">
+        <div class="hero-color-block"></div>
+        <div class="hero-image-wrap">
+          <img src="/art/chromatic-rhythm.jpg" alt="Vivid abstract artwork in yellow, orange, red and turquoise" class="hero-image" />
+          <button class="hero-art-link" data-product="chromatic-rhythm" aria-label="View Chromatic Rhythm artwork"><span>View piece</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="edition-seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs><text><textPath href="#sealPath">LIMITED EDITION • ORIGINAL ART • </textPath></text><text class="seal-ms" x="60" y="70" text-anchor="middle">MS</text></svg></div>
+        <div class="hero-caption"><div><span class="caption-number">01 / 06</span><h2>Chromatic Rhythm</h2></div><span class="caption-price">From $85</span></div>
+        <span class="hero-side-note">THE NEW COLLECTION — 2026</span>
+      </div>
+      <a href="#collection" class="scroll-cue"><span class="scroll-line"></span> SCROLL TO DISCOVER</a>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track">
+      <span>COLOR OUTSIDE THE LINES</span><i>✳</i><span>MAKE YOUR SPACE YOUR OWN</span><i>✳</i><span>ART TO FEEL SOMETHING</span><i>✳</i>
+      <span>COLOR OUTSIDE THE LINES</span><i>✳</i><span>MAKE YOUR SPACE YOUR OWN</span><i>✳</i><span>ART TO FEEL SOMETHING</span><i>✳</i>
+    </div></div>
+    <section class="collection section-shell" id="collection">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 — THE COLLECTION</p><h2>Find your <em>feeling.</em></h2></div><p>A collection of moments, memories, and happy accidents. Find the piece that speaks your language.</p></div>
+      <div class="collection-tools reveal">
+        <div class="filters" role="group" aria-label="Filter artworks">
+          <button class="filter active" data-filter="all" aria-pressed="true">All works <sup>6</sup></button><button class="filter" data-filter="abstract" aria-pressed="false">Abstract</button><button class="filter" data-filter="color-study" aria-pressed="false">Color studies</button><button class="filter" data-filter="botanical" aria-pressed="false">Botanical</button>
+        </div>
+        <label class="sort-label">Sort by <select id="sort-select" aria-label="Sort artworks"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="title">Title: A–Z</option></select></label>
+      </div>
+      <div class="art-grid" id="art-grid" aria-live="polite"></div>
+      <div class="collection-end reveal"><span>YOU'VE GOT GOOD TASTE.</span><p>Every piece starts as an original in my studio.<br />Every print is made to do it justice.</p></div>
+    </section>
+    <section class="story" id="story">
+      <div class="story-art reveal"><div class="story-backdrop"></div><img src="/art/velvet-horizon.jpg" alt="Colorful work in progress in Michael Stroud's studio" loading="lazy" /><span class="story-art-note">IN THE STUDIO, WHERE IT ALL BEGINS.</span><span class="story-doodle" aria-hidden="true">✳</span></div>
+      <div class="story-copy reveal"><p class="eyebrow">02 — BEHIND THE CANVAS</p><h2>Hi, I’m Michael.<br /><em>I make art to feel.</em></h2><p class="story-lead">Not to match the sofa. Not to follow the rules. Just to capture something real—and make you feel it, too.</p><p>My work lives somewhere between instinct and intention. It’s about color that catches you off guard, marks that don’t need explaining, and those happy accidents you couldn’t plan if you tried.</p><p>Every print comes from an original piece made in my studio. I’m involved in every step, so what arrives at your door feels as alive as what left my hands.</p><a class="underlined-link" href="mailto:hello@michaelstroud.art">A little more about me <span>↗</span></a><div class="signature">Michael Stroud</div></div>
+    </section>
+    <section class="print-guide section-shell" id="print-guide">
+      <div class="guide-heading reveal"><p class="eyebrow">03 — THE GOOD DETAILS</p><h2>Gallery quality.<br /><em>Without the gallery.</em></h2><p>Beautiful art should last. That’s why I’m just as particular about my prints as I am about my paintings.</p></div>
+      <div class="guide-features">
+        <article class="reveal"><span class="feature-icon">✳</span><span class="feature-number">01</span><h3>Color, true to the original</h3><p>Archival giclée printing captures every nuance, brushstroke, and beautifully unexpected detail.</p></article>
+        <article class="reveal"><span class="feature-icon">◌</span><span class="feature-number">02</span><h3>Paper worth touching</h3><p>Heavyweight, museum-grade matte paper with a subtle texture. Made to be enjoyed for generations.</p></article>
+        <article class="reveal"><span class="feature-icon">□</span><span class="feature-number">03</span><h3>Ready for your favorite frame</h3><p>Standard sizes make framing easy. Each print includes a white border for a clean, gallery finish.</p></article>
+      </div>
+      <div class="shipping-note reveal"><span>FROM MY STUDIO TO YOUR SPACE</span><p>Thoughtfully packaged · Tracked worldwide shipping · 30-day returns</p></div>
+    </section>
+    <section class="newsletter">
+      <div class="newsletter-star" aria-hidden="true">✳</div><p class="eyebrow">STAY IN THE LOOP, NOT THE NOISE</p><h2>A little art in <em>your inbox.</em></h2><p>New work, studio stories, and first dibs on limited editions.<br />Sent occasionally. Always worth opening.</p>
+      <form id="newsletter-form" novalidate><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" autocomplete="email" placeholder="Your email address" required /><button type="submit">Join the studio list <span>↗</span></button></form><p class="form-message" role="status"></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top"><a class="footer-wordmark" href="#top">MICHAEL<br /><em>STROUD</em></a><p>Original art.<br />Thoughtfully reproduced.<br />Made to be lived with.</p><div class="footer-links"><div><span>EXPLORE</span><a href="#collection">The collection</a><a href="#story">My story</a><a href="#print-guide">Print guide</a></div><div><span>SAY HELLO</span><a href="mailto:hello@michaelstroud.art">Email</a><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://pinterest.com" target="_blank" rel="noreferrer">Pinterest ↗</a></div></div></div>
+    <div class="footer-bottom"><span>© 2026 MICHAEL STROUD STUDIO</span><div><button data-info="shipping">Shipping & returns</button><button data-info="privacy">Privacy</button></div><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-header"><h2>Your bag <span class="drawer-count">(0)</span></h2><button class="drawer-close" aria-label="Close shopping bag">×</button></div><div class="cart-body" id="cart-body"></div><div class="cart-footer" id="cart-footer"></div></aside>
+  <dialog class="product-modal" id="product-modal"><button class="modal-close" aria-label="Close artwork details">×</button><div id="product-content"></div></dialog>
+  <dialog class="search-modal" id="search-modal"><div class="search-header"><span>FIND YOUR NEXT FAVORITE</span><button class="search-close" aria-label="Close search">×</button></div><div class="search-input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg><input id="search-input" type="search" placeholder="Search by title, color, or feeling…" aria-label="Search artworks" autocomplete="off" /></div><div class="search-results" id="search-results"></div></dialog>
+  <dialog class="info-modal" id="info-modal"><button class="info-close" aria-label="Close information">×</button><div id="info-content"></div></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
